@@ -1,0 +1,5 @@
+psutil>=6.0
+customtkinter>=5.2.2
+matplotlib>=3.8
+pystray>=0.19.5
+pillow>=10.2
